@@ -33,7 +33,7 @@ export function ContactCard(): ReactNode {
                   Let&rsquo;s connect
                 </h2>
                 <p className="max-w-[29ch] text-[18px] leading-[1.4] tracking-tight text-foreground/65 sm:text-[22px] mb-6">
-                  I&rsquo;m appalled u havent hired me already. :c
+                   Ready to ship something real? Let’s talk.
                 </p>
                 <ContactCardCtas />
               </div>
