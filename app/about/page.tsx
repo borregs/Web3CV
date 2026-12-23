@@ -36,7 +36,7 @@ export default function AboutPage(): ReactNode {
                 My journey into design began when I realized how much money I needed to support my family... Buying power tools was a no-brainer to me and my ex wife. That led me to embrace <strong className="font-semibold text-foreground">Embedded sytems</strong> and <strong className="font-semibold text-foreground">automations</strong> as a second nature, its incredible how much one ends up balancing when need, meets desire and expectations.
               </p>
               <p>
-                Currently acting as Chief Technical Officer at small industrial design workshop, shipping bespoke and custom goods &amp; <strong className="font-semibold text-foreground">Creative Direction</strong> to local brands and influencers. I&rsquo;m always looking for opportunities to <strong className="font-semibold text-foreground">get more money more sleep</strong>.
+                Currently acting as Chief Technical Officer at small industrial design workshop, shipping bespoke and custom goods &amp; <strong className="font-semibold text-foreground">Creative Direction</strong> to local brands and influencers. I build automations and voice agents that do the repetitive work and pay for themselves. Always open to interesting problems, clean architecture, and work that runs without babysitting at 3 a.m.
               </p>
             </div>
           </div>
